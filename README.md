@@ -2,6 +2,8 @@
 
 Sistema desktop de RH que calcula a folha de pagamento sozinho: **INSS progressivo faixa a faixa, IRRF sobre a base depois do INSS e desconto de vale-transporte limitado a 6%**. Feito em Java com Swing, MySQL e JDBC.
 
+**Também existe como API REST:** o mesmo cálculo de folha em Spring Boot, com login JWT, Swagger e testes de integração, no repositório [rh-folha-api](https://github.com/PedroFerrari01/rh-folha-api).
+
 ![Folha de pagamento gerada pelo sistema](docs/folha.png)
 
 | Holerite | Funcionários |
@@ -95,4 +97,4 @@ No Windows, troque `:` por `;` no `-cp`.
 - [ ] Holerite em PDF
 - [ ] Login com perfis (gestor de RH e funcionário)
 - [ ] Maven e GitHub Actions para rodar os testes a cada envio
-- [ ] Versão como API REST com Spring Boot
+- [x] Versão como API REST com Spring Boot ([rh-folha-api](https://github.com/PedroFerrari01/rh-folha-api))
